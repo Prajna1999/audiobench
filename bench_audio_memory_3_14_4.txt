@@ -1,0 +1,76 @@
+
+=== Config: SIMULATE_FIX=False, MALLOC_ARENA_MAX=default, LD_PRELOAD=none ===
+
+Baseline (before loop):  RSS=16.1 MB  objects=8,933  py_heap=0.00 MB
+
+Per-25-task samples:
+  iter     RSS MB     py_obj   py_heap MB    peak MB
+     0       16.1      8,938         0.00       0.09
+    25       19.7      8,939         0.00       2.23
+    50       23.0      8,940         0.00       2.23
+    75       23.1      8,941         0.00       2.23
+   100       23.1      8,942         0.01       2.23
+   125       23.1      8,943         0.01       2.23
+   150       23.1      8,944         0.01       2.23
+   175       23.1      8,945         0.01       2.23
+   200       26.9      8,946         0.01       2.23
+   225       27.1      8,947         0.01       2.23
+   250       27.1      8,948         0.01       2.23
+   275       27.1      8,949         0.01       2.23
+   300       27.1      8,950         0.01       2.23
+   325       27.1      8,951         0.01       2.24
+   350       27.1      8,952         0.01       2.24
+   375       27.1      8,953         0.01       2.24
+   400       30.5      8,954         0.01       2.24
+   425       30.6      8,955         0.01       2.24
+   450       30.6      8,956         0.01       2.24
+   475       30.6      8,957         0.01       2.24
+
+Final:  RSS=30.6 MB  objects=8,958  py_heap=0.01 MB
+
+RSS growth: +14.5 MB
+Python heap growth: +0.01 MB
+Object count growth: +25
+
+GC runs: 21
+  avg pause: 389.8 µs
+  p99 pause: 0.748 ms
+  max pause: 0.654 ms
+
+=== Config: SIMULATE_FIX=True, MALLOC_ARENA_MAX=default, LD_PRELOAD=none ===
+
+Baseline (before loop):  RSS=16.4 MB  objects=8,933  py_heap=0.00 MB
+
+Per-25-task samples:
+  iter     RSS MB     py_obj   py_heap MB    peak MB
+     0       16.4      8,938         0.00       0.07
+    25       17.0      8,939         0.00       0.48
+    50       17.0      8,940         0.00       0.48
+    75       17.1      8,941         0.00       0.48
+   100       17.7      8,942         0.00       0.48
+   125       17.7      8,943         0.01       0.48
+   150       17.7      8,944         0.01       0.48
+   175       17.7      8,945         0.01       0.48
+   200       17.7      8,946         0.01       0.49
+   225       17.7      8,947         0.01       0.49
+   250       17.7      8,948         0.01       0.49
+   275       17.7      8,949         0.01       0.49
+   300       18.5      8,950         0.01       0.49
+   325       19.0      8,951         0.01       0.49
+   350       19.0      8,952         0.01       0.49
+   375       19.1      8,953         0.01       0.49
+   400       19.1      8,954         0.01       0.49
+   425       19.1      8,955         0.01       0.49
+   450       19.7      8,956         0.01       0.49
+   475       19.7      8,957         0.01       0.49
+
+Final:  RSS=21.0 MB  objects=8,958  py_heap=0.01 MB
+
+RSS growth: +4.5 MB
+Python heap growth: +0.01 MB
+Object count growth: +25
+
+GC runs: 21
+  avg pause: 437.4 µs
+  p99 pause: 0.699 ms
+  max pause: 0.692 ms

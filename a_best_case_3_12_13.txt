@@ -1,0 +1,8 @@
+gc runs: 71,327
+max: 540.429 ms
+avg: 45.4 µs
+stddev: 3.443 ms
+p99: 0.060 ms
+max rss: 3,953,760.0 MB
+
+The pauses are long. SO took a while for the program to run.

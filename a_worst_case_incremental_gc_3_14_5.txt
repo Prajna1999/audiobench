@@ -1,0 +1,6 @@
+gc runs: 4,997
+max: 1.136 ms
+avg: 152.6 µs
+stddev: 0.140 ms
+p99: 0.807 ms
+max rss: 20,240.0 MB
